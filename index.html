@@ -108,7 +108,7 @@ header{flex:none;background:color-mix(in srgb,var(--surface) 86%,transparent);
 .bank{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;
   min-height:116px;padding:12px;border-radius:20px}
 .bank.over{background:var(--sunk)}
-.tile{font-family:var(--han);font-size:2.6rem;font-weight:500;line-height:1.05;background:var(--surface);
+.tile{font-family:var(--han);font-size:2.6rem;font-weight:500;line-height:1.05;white-space:nowrap;background:var(--surface);
   border:2px solid var(--line);border-bottom-width:5px;border-radius:18px;padding:14px 20px;
   color:var(--ink);touch-action:none;user-select:none;box-shadow:0 2px 5px rgba(90,60,40,.08);
   transition:transform .12s,border-color .12s,background .12s}
@@ -161,6 +161,12 @@ header{flex:none;background:color-mix(in srgb,var(--surface) 86%,transparent);
 .cell.got{background:var(--surface);border-color:var(--mint)}
 .cbar{height:9px;border-radius:999px;background:var(--sunk);overflow:hidden;margin:6px 0 14px}
 .cbar i{display:block;height:100%;background:var(--mint)}
+@media (max-width:640px){
+  .btn{font-size:.78rem;padding:6px 11px}
+  .brand span{display:none}
+  .tile{font-size:2rem;padding:11px 14px}
+  .prompt .en{font-size:1.15rem}
+}
 </style>
 
 <header><div class="bar wrap">
